@@ -1,0 +1,130 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+</head>
+<style>
+    * {
+        margin: 0%;
+        padding: 0%;
+        box-sizing: border-box;
+    }
+.background{
+         display: flex;
+         margin-left: 20%;
+         height: 100vh;
+         width: 50vw;
+         background-image: url(https://thumbs.dreamstime.com/b/cricket-stadium-crowd-green-grass-field-wide-angle-view-sunset-lighting-close-up-image-crumpled-metallic-foil-black-tone-343754670.jpg); 
+}
+.front{
+    width: 60%;
+    height: 95vh;
+    background-color: white;
+    margin-left: 20%;
+    opacity: 0.8;
+    margin-top: 2%;
+    padding: 5%;
+}
+h1{
+    font-size: 23px;
+    margin-top: -4% ;
+    margin-left: -4%;
+    white-space: nowrap;
+}
+.note{
+    margin-left: 43px;
+    font-size: 15px;
+    color: gray;
+}
+.Products{
+    font-size: 18px;
+    font-weight: bold;
+}
+.inside{
+    border: 1px solid gray;
+    width: 60%;
+    height: 38%;
+    margin-top: -10%;
+    margin-left: 0.4%;
+    padding: 3%;
+}
+.description{
+    font-size: small;
+    color: gray;
+}
+.Baseball{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: -1%;
+}
+.dollar{
+    font-size: 18px;
+    font-weight: bold;
+    padding-top: 5px;
+    margin-top: -9%;
+}
+.outer{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+}
+.subtotal{
+    font-size: 16px;
+    font-weight: bold;
+    padding-top: 10px;
+}
+.text{
+    padding-top: 10px;
+}
+</style>
+
+<body>
+    <div class="background">
+       <div class="front">
+            <h1>Baseball Club T-Shirt Order Form</h1>
+            <p class="note">ABC High School Baseball Club</p><br>
+            <p class="Products">My Products</p><br><br>
+            <div class="inside">
+                <img style="width: 20%;height: 20%;"
+                    src="https://blog.playo.co/wp-content/uploads/2016/03/Virat-Kohli.jpeg">
+                <p class="Baseball">Baseball T-shirt</p><br>
+                <p class="dollar">$20.00</p>
+                <div class="outer">
+                    <label for="Quantity">Quantity</label>
+                    <select name="Quantity" id="Quantity">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                    <label for="Sizes">Sizes</label>
+                    <select name="Sizes" id="Sizes">
+                        <option value="1">S</option>
+                        <option value="2">L</option>
+                        <option value="3">M</option>
+                        <option value="4">XL</option>
+                        <option value="5">XXL</option>
+                    </select>
+                </div>
+                <p class="subtotal">Item subtotal:$20.00</p>
+            </div>
+            <div>
+                <h3>Purchaser's Full Name </h3>
+                <input type="text">
+                <p>First Name</p>
+                <input type="text"><br>
+                <h3>Email Address </h3>
+                <input type="text">
+                <p>example@example.com</p><br>
+                <h3 class="Contact">Contact Number </h3>
+                <input type="text" placeholder="000-000-0000">
+            </div><br>
+            <h3>Your Coach's Name </h3>
+            <input type="text">
+        </div>
+    </div>
+    </div>
+</body>
+</html>
